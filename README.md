@@ -1,5 +1,6 @@
 # Employee Management System
-
+Live frontend: https://employee-frontend-lilac.vercel.app
+Live API: https://employee-management-system-c1vl.onrender.com/api/employees
 A RESTful backend application to manage employee records. Built with **Java 21, Spring Boot, Spring Data JPA and MySQL**, using a layered architecture (Controller > Service > Repository > Entity).
 
 ## Features
